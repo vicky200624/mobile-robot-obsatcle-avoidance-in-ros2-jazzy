@@ -1,0 +1,1 @@
+/home/vicky/ws_mobile3/build/mobile_robot/launch/gazebo_model.launch.py
